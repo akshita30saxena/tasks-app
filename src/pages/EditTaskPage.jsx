@@ -24,7 +24,7 @@ const EditTaskPage = () => {
   return (
     <div className="container py-5">
       <h2 className="mb-4">Edit Task</h2>
-      {task ? <TaskForm onCancel={cancel} onSubmit={handleSubmit} initialData={task && task[0]} /> : <p>Loading...</p>}
+      {task ? <TaskForm onCancel={cancel} onSubmit={handleSubmit} initialData={task} /> : <p>Loading...</p>}
     </div>
   );
 };
